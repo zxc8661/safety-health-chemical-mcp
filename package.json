@@ -1,0 +1,24 @@
+{
+  "name": "she-mcp",
+  "version": "0.1.0",
+  "description": "안전·보건·화학 특화 MCP 서버 — 공단 스마트검색 + 법제처 국가법령 + KOSHA GUIDE + MSDS",
+  "type": "module",
+  "bin": { "she-mcp": "dist/index.js" },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "npm run build && node --test \"dist/lib/*.test.js\"",
+    "smoke": "npm run build && node dist/smoke.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "fast-xml-parser": "^4.5.0",
+    "fflate": "^0.8.2",
+    "pdf-parse": "1.1.1",
+    "zod": "^3.25.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.0"
+  }
+}
